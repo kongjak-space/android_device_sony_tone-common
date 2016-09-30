@@ -5,6 +5,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
+#include <android/binder_interface_utils.h>
 #include <log/log.h>
 
 #include <hardware/hardware.h>
@@ -17,7 +18,9 @@ namespace android {
 namespace hardware {
 namespace vibrator {
 
-Vibrator::Vibrator() {
+Vibrator::Vibrator(vibrator_device_t *device) : mDevice(device) {}
+
+std::shared_ptr<Vibrator> Vibrator::create() {
     vibrator_device_t *vib_device;
     const hw_module_t *hw_module = nullptr;
 
@@ -26,14 +29,17 @@ Vibrator::Vibrator() {
         ret = vibrator_open(hw_module, &vib_device);
         if (ret != 0) {
             ALOGE("vibrator_open failed: %d", ret);
-            return;
         }
     } else {
         ALOGE("hw_get_module %s failed: %d", VIBRATOR_HARDWARE_MODULE_ID, ret);
-        return;
     }
 
-    mDevice = vib_device;
+    if (ret == 0) {
+        return ndk::SharedRefBase::make<Vibrator>(vib_device);
+    } else {
+        ALOGE("Failed to open legacy vibrator HAL.");
+        return nullptr;
+    }
 }
 
 ndk::ScopedAStatus Vibrator::getCapabilities(int32_t* _aidl_return) {

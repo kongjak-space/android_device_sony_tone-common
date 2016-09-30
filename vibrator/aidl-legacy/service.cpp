@@ -15,7 +15,7 @@ using ::aidl::android::hardware::vibrator::Vibrator;
 
 int main() {
     ABinderProcess_setThreadPoolMaxThreadCount(0);
-    std::shared_ptr<Vibrator> vibrator = ndk::SharedRefBase::make<Vibrator>();
+    std::shared_ptr<Vibrator> vibrator = Vibrator::create();
     if (!vibrator) {
         return EXIT_FAILURE;
     }

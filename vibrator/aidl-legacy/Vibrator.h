@@ -7,6 +7,7 @@
 #pragma once
 
 #include <aidl/android/hardware/vibrator/BnVibrator.h>
+#include <memory>
 
 #include <hardware/hardware.h>
 #include <hardware/vibrator.h>
@@ -26,7 +27,8 @@ namespace vibrator {
 
 class Vibrator : public BnVibrator {
 public:
-    Vibrator();
+    Vibrator(vibrator_device_t *device);
+    static std::shared_ptr<Vibrator> create();
 
     ndk::ScopedAStatus getCapabilities(int32_t* _aidl_return) override;
     ndk::ScopedAStatus off() override;
