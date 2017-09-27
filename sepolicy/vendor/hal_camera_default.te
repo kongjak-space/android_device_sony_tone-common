@@ -1,2 +1,6 @@
 # Allow hal_camera_default to read sysfs
 allow hal_camera_default sysfs:file r_file_perms;
+
+# Legacy camera display timing requests and HIDL callbacks.
+allow hal_camera_default fwk_display_hwservice:hwservice_manager find;
+binder_call(display_service_server, hal_camera_default)
