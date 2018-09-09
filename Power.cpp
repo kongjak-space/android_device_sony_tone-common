@@ -63,6 +63,10 @@ void setInteractive(bool interactive) {
     set_interactive(interactive ? 1 : 0);
 }
 
+static void powerHint(power_hint_t hint, int32_t data) {
+    power_hint(static_cast<power_hint_t>(hint), data ? (&data) : NULL);
+}
+
 ndk::ScopedAStatus Power::setMode(Mode type, bool enabled) {
     LOG(INFO) << "Power setMode: " << static_cast<int32_t>(type) << " to: " << enabled;
 #ifdef MODE_EXT
