@@ -23,4 +23,7 @@ genfscon debugfs /wlan0                  u:object_r:debugfs_wlan:s0
 
 genfscon sysfs /devices/soc/400f000.qcom,spmi/spmi-0/spmi0-03/400f000.qcom,spmi:qcom,pmi8994@3:qcom,leds@d000/leds u:object_r:sysfs_leds:s0
 
-genfscon sysfs /sys/devices/soc/9300000.qcom,lpass       u:object_r:sysfs_msm_subsys:s0
+# Dora's 4.4 subsystem numbering; allow discovery without generic sysfs access.
+genfscon sysfs /devices/soc/1c00000.qcom,ssc/subsys3/name u:object_r:sysfs_ssr:s0
+genfscon sysfs /devices/soc/9300000.qcom,lpass/subsys2/name u:object_r:sysfs_ssr:s0
+genfscon sysfs /devices/soc/2080000.qcom,mss/subsys4/name u:object_r:sysfs_ssr:s0
