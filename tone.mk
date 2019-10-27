@@ -45,6 +45,7 @@ TARGET_SCREEN_WIDTH := 1080
 PRODUCT_SOONG_NAMESPACES += \
     device/sony/tone-common \
     hardware/broadcom/libbt \
+    hardware/google/pixel/thermal \
     vendor/sony/hardware/display \
     hardware/qcom/media
 
@@ -453,8 +454,7 @@ PRODUCT_PACKAGES += \
 
 # Thermal
 PRODUCT_PACKAGES += \
-    android.hardware.thermal@1.0-impl \
-    android.hardware.thermal@1.0-service
+    android.hardware.thermal@2.0-service.pixel
 
 # Thermanager
 PRODUCT_PACKAGES += \
