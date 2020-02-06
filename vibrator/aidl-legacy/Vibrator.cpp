@@ -38,7 +38,8 @@ Vibrator::Vibrator() {
 
 ndk::ScopedAStatus Vibrator::getCapabilities(int32_t* _aidl_return) {
     ALOGV("Vibrator reporting capabilities");
-    *_aidl_return = IVibrator::CAP_ON_CALLBACK;
+    int32_t ret = 0;
+    *_aidl_return = ret;
     return ndk::ScopedAStatus::ok();
 }
 
@@ -51,7 +52,10 @@ ndk::ScopedAStatus Vibrator::off() {
     return ndk::ScopedAStatus::ok();
 }
 
-ndk::ScopedAStatus Vibrator::on(int32_t timeoutMs, const std::shared_ptr<IVibratorCallback>& /*callback*/) {
+ndk::ScopedAStatus Vibrator::on(int32_t timeoutMs, const std::shared_ptr<IVibratorCallback>& callback) {
+    if (callback) {
+        return ndk::ScopedAStatus::fromExceptionCode(EX_UNSUPPORTED_OPERATION);
+    }
     int32_t ret = mDevice->vibrator_on(mDevice, timeoutMs);
     if (ret != 0) {
         ALOGE("on command failed : %s", strerror(-ret));

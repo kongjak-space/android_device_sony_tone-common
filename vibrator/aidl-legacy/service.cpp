@@ -9,12 +9,16 @@
 #include <android/binder_manager.h>
 #include <android/binder_process.h>
 #include <android-base/logging.h>
+#include <cstdlib>
 
 using ::aidl::android::hardware::vibrator::Vibrator;
 
 int main() {
     ABinderProcess_setThreadPoolMaxThreadCount(0);
     std::shared_ptr<Vibrator> vibrator = ndk::SharedRefBase::make<Vibrator>();
+    if (!vibrator) {
+        return EXIT_FAILURE;
+    }
 
     const std::string instance = std::string() + Vibrator::descriptor + "/default";
     binder_status_t status = AServiceManager_addService(vibrator->asBinder().get(), instance.c_str());
