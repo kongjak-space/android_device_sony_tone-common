@@ -215,8 +215,15 @@ static void process_interaction_hint(void* data) {
 
     struct timespec cur_boost_timespec;
     long long elapsed_time;
-    int duration = kMinInteractiveDuration;
+    if (data && *((int*)data) < 0) {
+        if (CHECK_HANDLE(interaction_handle)) {
+            release_request(interaction_handle);
+            interaction_handle = -1;
+        }
+        return;
+    }
 
+    int duration = kMinInteractiveDuration;
     if (current_mode != NORMAL_MODE) {
         ALOGV("%s: ignoring due to other active perf hints", __func__);
         return;
