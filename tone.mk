@@ -45,6 +45,8 @@ TARGET_SCREEN_WIDTH := 1080
 PRODUCT_SOONG_NAMESPACES += \
     device/sony/tone-common \
     hardware/broadcom/libbt \
+    hardware/google/interfaces \
+    hardware/google/pixel/pixelstats \
     hardware/google/pixel/thermal \
     vendor/sony/hardware/display \
     hardware/qcom/media
