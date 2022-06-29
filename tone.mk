@@ -178,6 +178,7 @@ PRODUCT_PACKAGES += charger_res_images
 # Common init scripts
 PRODUCT_PACKAGES += \
     fstab.qcom \
+    fstab.qcom.ramdisk \
     init.qcom.rc \
     init.qcom.sh \
     init.qcom.msim.sh \
