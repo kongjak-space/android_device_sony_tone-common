@@ -1,20 +1,22 @@
-// SPDX-License-Identifier: Apache-2.0
-// Copyright (C) 2026 The LineageOS Project
-
 cc_binary {
-    name: "android.hardware.memtrack-service.sony-tone",
+    name: "vendor.qti.hardware.memtrack-service",
     relative_install_path: "hw",
+    init_rc: ["memtrack_qti.rc"],
+    vintf_fragments: ["memtrack_qti.xml"],
     vendor: true,
-    init_rc: ["android.hardware.memtrack-service.sony-tone.rc"],
-    vintf_fragments: ["android.hardware.memtrack-service.sony-tone.xml"],
-    srcs: ["service.cpp"],
-    header_libs: ["libhardware_headers"],
-    shared_libs: [
-        "android.hardware.memtrack-V1-ndk",
-        "libbase",
-        "libbinder_ndk",
-        "libhardware",
-        "liblog",
+    cflags: [
+        "-Werror",
+        "-DLOG_TAG=\"memtrack\""
     ],
-    cflags: ["-Wall", "-Wextra", "-Werror"],
+    shared_libs: [
+        "libbase",
+        "liblog",
+        "libbinder_ndk",
+        "android.hardware.memtrack-V1-ndk_platform",
+    ],
+    srcs: [
+        "service.cpp",
+        "memtrack.cpp",
+        "memtrack_kgsl.cpp",
+    ],
 }
