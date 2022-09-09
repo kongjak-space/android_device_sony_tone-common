@@ -51,7 +51,10 @@ ndk::ScopedAStatus Memtrack::getMemory(int pid, MemtrackType type,
     }
 
     _aidl_return->clear();
-
+    // pid 0 is only supported for GL type to report total private memory.
+    if (pid == 0 && type != MemtrackType::GL) {
+        return ndk::ScopedAStatus::ok();
+    }
     if (type == MemtrackType::GL || type == MemtrackType::GRAPHICS) {
         const int result = getKgslMemory(pid, type, _aidl_return);
         if (result != 0) {
