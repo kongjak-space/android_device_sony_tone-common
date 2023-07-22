@@ -1,7 +1,9 @@
 # DebugFS access
-userdebug_or_eng(`
-  allow rmt_storage debugfs_rmt:dir search;
-  allow rmt_storage debugfs_rmt:file rw_file_perms;
+no_debugfs_restriction(`
+  userdebug_or_eng(`
+    allow rmt_storage debugfs_rmt:dir search;
+    allow rmt_storage debugfs_rmt:file rw_file_perms;
+  ')
 ')
 
 allow rmt_storage modem_block_device:blk_file rw_file_perms;
