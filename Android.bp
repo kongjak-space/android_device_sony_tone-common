@@ -13,3 +13,10 @@ vintf_compatibility_matrix {
     srcs: ["framework_compatibility_matrix_kernel.xml"],
     kernel_configs: ["kernel_config_p_4.4"],
 }
+
+prebuilt_etc {
+    name: "init.recovery.dora.adb.rc",
+    src: "rootdir/etc/init.recovery.dora.adb.rc",
+    sub_dir: "init",
+    recovery: true,
+}
