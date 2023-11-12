@@ -57,7 +57,7 @@
 /(vendor|system/vendor)/bin/tad_static			u:object_r:tad_exec:s0
 
 # Binaries
-/vendor/bin/hw/android\.hardware\.thermal@2\.0-service\.pixel u:object_r:hal_thermal_default_exec:s0
+/vendor/bin/hw/android\.hardware\.thermal-service\.pixel u:object_r:hal_thermal_default_exec:s0
 /vendor/bin/thermal_symlinks u:object_r:init-thermal-symlinks-sh_exec:s0
 /(vendor|system/vendor)/bin/keyprovd               u:object_r:keyprovd_exec:s0
 /(vendor|system/vendor)/bin/macaddrsetup           u:object_r:macaddrsetup_exec:s0
