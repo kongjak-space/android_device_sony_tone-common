@@ -6725,7 +6725,7 @@ int32_t QCameraParameters::initDefaultParameters()
     // Set min max values for Blur values (min: 0, max: 100, step: 1)
     if (isDualCamera()) {
         String8 minMaxValues = createMinMaxValuesString(0, 100, 1);
-        set(KEY_QC_SUPPORTED_DEGREES_OF_BLUR, minMaxValues.string());
+        set(KEY_QC_SUPPORTED_DEGREES_OF_BLUR, minMaxValues.c_str());
         set(KEY_QC_IS_BOKEH_MODE_SUPPORTED, 1);
         set(KEY_QC_IS_BOKEH_MPO_SUPPORTED, 1);
         set(KEY_QC_BOKEH_MODE, 0);
@@ -6734,12 +6734,12 @@ int32_t QCameraParameters::initDefaultParameters()
         cam_dimension_t bokehPicSize = { CAM_BOKEH_TELE_WIDTH, CAM_BOKEH_TELE_HEIGHT };
         String8 bokehPictureSizeValue = createSizesString(
                 &bokehPicSize, 1);
-        set(KEY_QC_BOKEH_PICTURE_SIZE, bokehPictureSizeValue.string());
-        LOGH("supported bokeh picture size: %s", bokehPictureSizeValue.string());
+        set(KEY_QC_BOKEH_PICTURE_SIZE, bokehPictureSizeValue.c_str());
+        LOGH("supported bokeh picture size: %s", bokehPictureSizeValue.c_str());
 
     } else {
         String8 minMaxValues = createMinMaxValuesString(0, 0, 0);
-        set(KEY_QC_SUPPORTED_DEGREES_OF_BLUR, minMaxValues.string());
+        set(KEY_QC_SUPPORTED_DEGREES_OF_BLUR, minMaxValues.c_str());
         set(KEY_QC_IS_BOKEH_MODE_SUPPORTED, 0);
         set(KEY_QC_IS_BOKEH_MPO_SUPPORTED, 0);
         set(KEY_QC_BOKEH_MODE, 0);
