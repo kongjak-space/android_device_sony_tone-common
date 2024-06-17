@@ -282,7 +282,7 @@ PRODUCT_PACKAGES += \
 
 # Lights
 PRODUCT_PACKAGES += \
-    android.hardware.light@2.0-service.sony_tone
+    android.hardware.light-service.sony_tone
 
 # LiveDisplay
 #PRODUCT_PACKAGES += \
