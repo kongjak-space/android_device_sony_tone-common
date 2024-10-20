@@ -67,8 +67,8 @@ vendor/lib/rfsa/adsp/libvpp_svc_skel.so
 vendor/lib/rfsa/adsp/us-syncproximity.so
 
 # Audio libraries
-etc/permissions/audiosphere.xml
-framework/audiosphere.jar
+system/etc/permissions/audiosphere.xml
+system/framework/audiosphere.jar
 vendor/lib64/soundfx/libasphere.so
 vendor/lib64/soundfx/libqcbassboost.so
 vendor/lib64/soundfx/libqcreverb.so
@@ -123,20 +123,20 @@ vendor/etc/sony_effect/znr_param_48k_SubSoiCam.tbl
 vendor/bin/hvdcp_opti
 
 # CMN firmware
-etc/firmware/cmnlib.b00:vendor/etc/firmware/cmnlib.b00
-etc/firmware/cmnlib.b01:vendor/etc/firmware/cmnlib.b01
-etc/firmware/cmnlib.b02:vendor/etc/firmware/cmnlib.b02
-etc/firmware/cmnlib.b03:vendor/etc/firmware/cmnlib.b03
-etc/firmware/cmnlib.b04:vendor/etc/firmware/cmnlib.b04
-etc/firmware/cmnlib.b05:vendor/etc/firmware/cmnlib.b05
-etc/firmware/cmnlib.mdt:vendor/etc/firmware/cmnlib.mdt
-etc/firmware/cmnlib64.b00:vendor/etc/firmware/cmnlib64.b00
-etc/firmware/cmnlib64.b01:vendor/etc/firmware/cmnlib64.b01
-etc/firmware/cmnlib64.b02:vendor/etc/firmware/cmnlib64.b02
-etc/firmware/cmnlib64.b03:vendor/etc/firmware/cmnlib64.b03
-etc/firmware/cmnlib64.b04:vendor/etc/firmware/cmnlib64.b04
-etc/firmware/cmnlib64.b05:vendor/etc/firmware/cmnlib64.b05
-etc/firmware/cmnlib64.mdt:vendor/etc/firmware/cmnlib64.mdt
+system/etc/firmware/cmnlib.b00:vendor/etc/firmware/cmnlib.b00
+system/etc/firmware/cmnlib.b01:vendor/etc/firmware/cmnlib.b01
+system/etc/firmware/cmnlib.b02:vendor/etc/firmware/cmnlib.b02
+system/etc/firmware/cmnlib.b03:vendor/etc/firmware/cmnlib.b03
+system/etc/firmware/cmnlib.b04:vendor/etc/firmware/cmnlib.b04
+system/etc/firmware/cmnlib.b05:vendor/etc/firmware/cmnlib.b05
+system/etc/firmware/cmnlib.mdt:vendor/etc/firmware/cmnlib.mdt
+system/etc/firmware/cmnlib64.b00:vendor/etc/firmware/cmnlib64.b00
+system/etc/firmware/cmnlib64.b01:vendor/etc/firmware/cmnlib64.b01
+system/etc/firmware/cmnlib64.b02:vendor/etc/firmware/cmnlib64.b02
+system/etc/firmware/cmnlib64.b03:vendor/etc/firmware/cmnlib64.b03
+system/etc/firmware/cmnlib64.b04:vendor/etc/firmware/cmnlib64.b04
+system/etc/firmware/cmnlib64.b05:vendor/etc/firmware/cmnlib64.b05
+system/etc/firmware/cmnlib64.mdt:vendor/etc/firmware/cmnlib64.mdt
 
 # Gatekeeper
 vendor/lib64/hw/gatekeeper.msm8996.so
@@ -185,7 +185,7 @@ vendor/bin/sct_service
 vendor/bin/taimport_vendor|28f86b8999145c3bf0bd462e0c5b3b1d56b2dd47
 
 # TA
-lib64/libtpm.so:vendor/lib64/libtpm.so
+system/lib64/libtpm.so:vendor/lib64/libtpm.so
 # tad_static moved from rootfs to vendor
 vendor/bin/tad_static|f9eeb8583656ad2a79752c8de69e144507f8b953
 vendor/bin/ta_qmi_service
@@ -195,73 +195,73 @@ vendor/lib/libta.so
 vendor/lib64/libta.so
 
 # TrustZone firmware
-etc/firmware/tzattest.b00:vendor/etc/firmware/tzattest.b00
-etc/firmware/tzattest.b01:vendor/etc/firmware/tzattest.b01
-etc/firmware/tzattest.b02:vendor/etc/firmware/tzattest.b02
-etc/firmware/tzattest.b03:vendor/etc/firmware/tzattest.b03
-etc/firmware/tzattest.b04:vendor/etc/firmware/tzattest.b04
-etc/firmware/tzattest.b05:vendor/etc/firmware/tzattest.b05
-etc/firmware/tzattest.b06:vendor/etc/firmware/tzattest.b06
-etc/firmware/tzattest.mdt:vendor/etc/firmware/tzattest.mdt
-etc/firmware/tzhdcp.b00:vendor/etc/firmware/tzhdcp.b00
-etc/firmware/tzhdcp.b01:vendor/etc/firmware/tzhdcp.b01
-etc/firmware/tzhdcp.b02:vendor/etc/firmware/tzhdcp.b02
-etc/firmware/tzhdcp.b03:vendor/etc/firmware/tzhdcp.b03
-etc/firmware/tzhdcp.b04:vendor/etc/firmware/tzhdcp.b04
-etc/firmware/tzhdcp.b05:vendor/etc/firmware/tzhdcp.b05
-etc/firmware/tzhdcp.b06:vendor/etc/firmware/tzhdcp.b06
-etc/firmware/tzhdcp.mdt:vendor/etc/firmware/tzhdcp.mdt
-etc/firmware/tzlibasb.b00:vendor/etc/firmware/tzlibasb.b00
-etc/firmware/tzlibasb.b01:vendor/etc/firmware/tzlibasb.b01
-etc/firmware/tzlibasb.b02:vendor/etc/firmware/tzlibasb.b02
-etc/firmware/tzlibasb.b03:vendor/etc/firmware/tzlibasb.b03
-etc/firmware/tzlibasb.b04:vendor/etc/firmware/tzlibasb.b04
-etc/firmware/tzlibasb.b05:vendor/etc/firmware/tzlibasb.b05
-etc/firmware/tzlibasb.b06:vendor/etc/firmware/tzlibasb.b06
-etc/firmware/tzlibasb.mdt:vendor/etc/firmware/tzlibasb.mdt
-etc/firmware/tzsuntory.b00:vendor/etc/firmware/tzsuntory.b00
-etc/firmware/tzsuntory.b01:vendor/etc/firmware/tzsuntory.b01
-etc/firmware/tzsuntory.b02:vendor/etc/firmware/tzsuntory.b02
-etc/firmware/tzsuntory.b03:vendor/etc/firmware/tzsuntory.b03
-etc/firmware/tzsuntory.b04:vendor/etc/firmware/tzsuntory.b04
-etc/firmware/tzsuntory.b05:vendor/etc/firmware/tzsuntory.b05
-etc/firmware/tzsuntory.b06:vendor/etc/firmware/tzsuntory.b06
-etc/firmware/tzsuntory.mdt:vendor/etc/firmware/tzsuntory.mdt
-etc/firmware/tztpm.b00:vendor/etc/firmware/tztpm.b00
-etc/firmware/tztpm.b01:vendor/etc/firmware/tztpm.b01
-etc/firmware/tztpm.b02:vendor/etc/firmware/tztpm.b02
-etc/firmware/tztpm.b03:vendor/etc/firmware/tztpm.b03
-etc/firmware/tztpm.b04:vendor/etc/firmware/tztpm.b04
-etc/firmware/tztpm.b05:vendor/etc/firmware/tztpm.b05
-etc/firmware/tztpm.b06:vendor/etc/firmware/tztpm.b06
-etc/firmware/tztpm.mdt:vendor/etc/firmware/tztpm.mdt
-etc/firmware/tzwidevine.b00:vendor/etc/firmware/tzwidevine.b00
-etc/firmware/tzwidevine.b01:vendor/etc/firmware/tzwidevine.b01
-etc/firmware/tzwidevine.b02:vendor/etc/firmware/tzwidevine.b02
-etc/firmware/tzwidevine.b03:vendor/etc/firmware/tzwidevine.b03
-etc/firmware/tzwidevine.b04:vendor/etc/firmware/tzwidevine.b04
-etc/firmware/tzwidevine.b05:vendor/etc/firmware/tzwidevine.b05
-etc/firmware/tzwidevine.b06:vendor/etc/firmware/tzwidevine.b06
-etc/firmware/tzwidevine.mdt:vendor/etc/firmware/tzwidevine.mdt
-etc/firmware/tzwvcpybuf.b00:vendor/etc/firmware/tzwvcpybuf.b00
-etc/firmware/tzwvcpybuf.b01:vendor/etc/firmware/tzwvcpybuf.b01
-etc/firmware/tzwvcpybuf.b02:vendor/etc/firmware/tzwvcpybuf.b02
-etc/firmware/tzwvcpybuf.b03:vendor/etc/firmware/tzwvcpybuf.b03
-etc/firmware/tzwvcpybuf.b04:vendor/etc/firmware/tzwvcpybuf.b04
-etc/firmware/tzwvcpybuf.b05:vendor/etc/firmware/tzwvcpybuf.b05
-etc/firmware/tzwvcpybuf.b06:vendor/etc/firmware/tzwvcpybuf.b06
-etc/firmware/tzwvcpybuf.mdt:vendor/etc/firmware/tzwvcpybuf.mdt
+system/etc/firmware/tzattest.b00:vendor/etc/firmware/tzattest.b00
+system/etc/firmware/tzattest.b01:vendor/etc/firmware/tzattest.b01
+system/etc/firmware/tzattest.b02:vendor/etc/firmware/tzattest.b02
+system/etc/firmware/tzattest.b03:vendor/etc/firmware/tzattest.b03
+system/etc/firmware/tzattest.b04:vendor/etc/firmware/tzattest.b04
+system/etc/firmware/tzattest.b05:vendor/etc/firmware/tzattest.b05
+system/etc/firmware/tzattest.b06:vendor/etc/firmware/tzattest.b06
+system/etc/firmware/tzattest.mdt:vendor/etc/firmware/tzattest.mdt
+system/etc/firmware/tzhdcp.b00:vendor/etc/firmware/tzhdcp.b00
+system/etc/firmware/tzhdcp.b01:vendor/etc/firmware/tzhdcp.b01
+system/etc/firmware/tzhdcp.b02:vendor/etc/firmware/tzhdcp.b02
+system/etc/firmware/tzhdcp.b03:vendor/etc/firmware/tzhdcp.b03
+system/etc/firmware/tzhdcp.b04:vendor/etc/firmware/tzhdcp.b04
+system/etc/firmware/tzhdcp.b05:vendor/etc/firmware/tzhdcp.b05
+system/etc/firmware/tzhdcp.b06:vendor/etc/firmware/tzhdcp.b06
+system/etc/firmware/tzhdcp.mdt:vendor/etc/firmware/tzhdcp.mdt
+system/etc/firmware/tzlibasb.b00:vendor/etc/firmware/tzlibasb.b00
+system/etc/firmware/tzlibasb.b01:vendor/etc/firmware/tzlibasb.b01
+system/etc/firmware/tzlibasb.b02:vendor/etc/firmware/tzlibasb.b02
+system/etc/firmware/tzlibasb.b03:vendor/etc/firmware/tzlibasb.b03
+system/etc/firmware/tzlibasb.b04:vendor/etc/firmware/tzlibasb.b04
+system/etc/firmware/tzlibasb.b05:vendor/etc/firmware/tzlibasb.b05
+system/etc/firmware/tzlibasb.b06:vendor/etc/firmware/tzlibasb.b06
+system/etc/firmware/tzlibasb.mdt:vendor/etc/firmware/tzlibasb.mdt
+system/etc/firmware/tzsuntory.b00:vendor/etc/firmware/tzsuntory.b00
+system/etc/firmware/tzsuntory.b01:vendor/etc/firmware/tzsuntory.b01
+system/etc/firmware/tzsuntory.b02:vendor/etc/firmware/tzsuntory.b02
+system/etc/firmware/tzsuntory.b03:vendor/etc/firmware/tzsuntory.b03
+system/etc/firmware/tzsuntory.b04:vendor/etc/firmware/tzsuntory.b04
+system/etc/firmware/tzsuntory.b05:vendor/etc/firmware/tzsuntory.b05
+system/etc/firmware/tzsuntory.b06:vendor/etc/firmware/tzsuntory.b06
+system/etc/firmware/tzsuntory.mdt:vendor/etc/firmware/tzsuntory.mdt
+system/etc/firmware/tztpm.b00:vendor/etc/firmware/tztpm.b00
+system/etc/firmware/tztpm.b01:vendor/etc/firmware/tztpm.b01
+system/etc/firmware/tztpm.b02:vendor/etc/firmware/tztpm.b02
+system/etc/firmware/tztpm.b03:vendor/etc/firmware/tztpm.b03
+system/etc/firmware/tztpm.b04:vendor/etc/firmware/tztpm.b04
+system/etc/firmware/tztpm.b05:vendor/etc/firmware/tztpm.b05
+system/etc/firmware/tztpm.b06:vendor/etc/firmware/tztpm.b06
+system/etc/firmware/tztpm.mdt:vendor/etc/firmware/tztpm.mdt
+system/etc/firmware/tzwidevine.b00:vendor/etc/firmware/tzwidevine.b00
+system/etc/firmware/tzwidevine.b01:vendor/etc/firmware/tzwidevine.b01
+system/etc/firmware/tzwidevine.b02:vendor/etc/firmware/tzwidevine.b02
+system/etc/firmware/tzwidevine.b03:vendor/etc/firmware/tzwidevine.b03
+system/etc/firmware/tzwidevine.b04:vendor/etc/firmware/tzwidevine.b04
+system/etc/firmware/tzwidevine.b05:vendor/etc/firmware/tzwidevine.b05
+system/etc/firmware/tzwidevine.b06:vendor/etc/firmware/tzwidevine.b06
+system/etc/firmware/tzwidevine.mdt:vendor/etc/firmware/tzwidevine.mdt
+system/etc/firmware/tzwvcpybuf.b00:vendor/etc/firmware/tzwvcpybuf.b00
+system/etc/firmware/tzwvcpybuf.b01:vendor/etc/firmware/tzwvcpybuf.b01
+system/etc/firmware/tzwvcpybuf.b02:vendor/etc/firmware/tzwvcpybuf.b02
+system/etc/firmware/tzwvcpybuf.b03:vendor/etc/firmware/tzwvcpybuf.b03
+system/etc/firmware/tzwvcpybuf.b04:vendor/etc/firmware/tzwvcpybuf.b04
+system/etc/firmware/tzwvcpybuf.b05:vendor/etc/firmware/tzwvcpybuf.b05
+system/etc/firmware/tzwvcpybuf.b06:vendor/etc/firmware/tzwvcpybuf.b06
+system/etc/firmware/tzwvcpybuf.mdt:vendor/etc/firmware/tzwvcpybuf.mdt
 
 # WiFi
 vendor/bin/cnss-daemon
 
 # WiFi firmware
-etc/firmware/wlan/bcmdhd/bcmdhd.cal:vendor/etc/firmware/wlan/bcmdhd/bcmdhd.cal
-etc/firmware/wlan/bcmdhd/bcmdhd.cal_b1:vendor/etc/firmware/wlan/bcmdhd/bcmdhd.cal_b1
-etc/firmware/wlan/bcmdhd/fw_bcmdhd_apsta.bin:vendor/etc/firmware/wlan/bcmdhd/fw_bcmdhd_apsta.bin
-etc/firmware/wlan/bcmdhd/fw_bcmdhd_apsta.bin_b1:vendor/etc/firmware/wlan/bcmdhd/fw_bcmdhd_apsta.bin_b1
-etc/firmware/wlan/bcmdhd/fw_bcmdhd.bin:vendor/etc/firmware/wlan/bcmdhd/fw_bcmdhd.bin
-etc/firmware/wlan/bcmdhd/fw_bcmdhd.bin_b1:vendor/etc/firmware/wlan/bcmdhd/fw_bcmdhd.bin_b1
+system/etc/firmware/wlan/bcmdhd/bcmdhd.cal:vendor/etc/firmware/wlan/bcmdhd/bcmdhd.cal
+system/etc/firmware/wlan/bcmdhd/bcmdhd.cal_b1:vendor/etc/firmware/wlan/bcmdhd/bcmdhd.cal_b1
+system/etc/firmware/wlan/bcmdhd/fw_bcmdhd_apsta.bin:vendor/etc/firmware/wlan/bcmdhd/fw_bcmdhd_apsta.bin
+system/etc/firmware/wlan/bcmdhd/fw_bcmdhd_apsta.bin_b1:vendor/etc/firmware/wlan/bcmdhd/fw_bcmdhd_apsta.bin_b1
+system/etc/firmware/wlan/bcmdhd/fw_bcmdhd.bin:vendor/etc/firmware/wlan/bcmdhd/fw_bcmdhd.bin
+system/etc/firmware/wlan/bcmdhd/fw_bcmdhd.bin_b1:vendor/etc/firmware/wlan/bcmdhd/fw_bcmdhd.bin_b1
 
 ## This part From SODP
 # Camera - from - SODP OEM 4.4 OEM Image
@@ -682,7 +682,7 @@ vendor/etc/perf/targetresourceconfigs.xml|478715f7bcb07e08e62be023ac0b6302ef65bd
 
 # Peripheral manager - from daisy' xiaomi/daisy/daisy_sprout:10/QKQ1.191002.002/V11.0.7.0.QDLMIXM
 vendor/bin/pm-proxy|1f216a6f54e9b97c026f3f3bc4d7d441d58d90a7
-vendor/bin/pm-service|8a521f14576d0d2edf03b4500a54379d37e15d4e
+vendor/bin/pm-service|8a521f14576d0d2edf03b4500a54379d37e15d4e|9a05cd7e4de1e9599fc428fc51621e3c46798eab
 vendor/lib64/libperipheral_client.so|20c8ab21fe28e41f60b59af0ba72de9f6b1996d2
 vendor/lib/libperipheral_client.so|b75a6adac094ddcd6ded9415cae83e18d1e7e5d0
 
@@ -726,8 +726,8 @@ vendor/lib/libdiag.so|1a946b18fcd5de254df8d631cd7677f595b3b2c8
 vendor/lib64/libdiag.so|8d92025445dcf905778a15e76adc1afdc3395642
 
 # QMI (shared dependencies) - LA.UM.9.6.3.r1-06200-89xx.0
-etc/permissions/privapp-permissions-qti.xml|3eda27003bad39514039190d0d7eb675ba034cb9
-etc/sysconfig/qti_whitelist.xml|e280dc9a012bd864c3fa91cf4439338d54218730
+system/etc/permissions/privapp-permissions-qti.xml|3eda27003bad39514039190d0d7eb675ba034cb9
+system/etc/sysconfig/qti_whitelist.xml|e280dc9a012bd864c3fa91cf4439338d54218730
 vendor/lib64/libdsi_netctrl.so|6cd16a99432f27d76f2dffd920dedde1baac3bbc
 vendor/lib64/libdsutils.so|3628bfbb317348a5047aa38c8d12924088d361ab
 vendor/lib64/libidl.so|857f7a75a51ade7d3621f7fa6da0e9461244ca01
@@ -992,24 +992,24 @@ vendor/bin/qseecomd|c4459544ef344b3723456f2310bd6e80b67c85b5
 vendor/lib64/libGPreqcancel.so|ce1d5bb9b4660c821361789c96861946a9762fd4
 vendor/lib64/libGPreqcancel_svc.so|b87931212ef21cae934fe0318a043bed64f65107
 vendor/lib64/libQSEEComAPI.so|d3c9df87d95313873e7ff9b4f92825dabd449a35
-vendor/lib64/libSecureUILib.so|02464e2d488c71adc2b98f8f614a9716f6173cc1
+vendor/lib64/libSecureUILib.so|02464e2d488c71adc2b98f8f614a9716f6173cc1|c0d21db3ebbac893b0ba0323cf842493aa96adc8
 vendor/lib64/libStDrvInt.so|987a06865440e3c20ce3130d5e65d7bbe84a0c2b
 vendor/lib64/libdrmfs.so|4da0e9cb3fb2979a43d060a080c91ad638955b4e
 vendor/lib64/libdrmtime.so|d0ff3f243f399f4b8b3aeeb7f2667d094a95e3c6
 vendor/lib64/libqisl.so|5644c79eff7e4d3f8dedd7b5281d94e59d897a20
 vendor/lib64/librpmb.so|fce6cfc104360f715e9981e98e3bdc5bbf2a76bb
-vendor/lib64/libsecureui.so|194ae1dfe1fc8f6c519b7eb7ed0cb54956f9f8b4
-vendor/lib64/libsecureui_svcsock.so|96d4284fdc3202f72e51a22e6ed45875f7584aa2
+vendor/lib64/libsecureui.so|194ae1dfe1fc8f6c519b7eb7ed0cb54956f9f8b4|94cc82fa888156663db3f1e80ceebe903e43ddb4
+vendor/lib64/libsecureui_svcsock.so|96d4284fdc3202f72e51a22e6ed45875f7584aa2|96e80fad9e2aaa4452dfc600328b360ddb202272
 vendor/lib64/libssd.so|5d462e0c3e13183f5a3d038f4054dd0f12cb84c9
 vendor/lib/libQSEEComAPI.so|3becb53edd33a6bd8e84b8695cec09b133c1717d
 
 # TUI - from - z2_row - OPR1.170623.032.4.0.247_181017
-lib/vendor.qti.hardware.tui_comm@1.0.so|9731f132da85eb8dbecaaeb8de8aae688451de88
-lib64/vendor.qti.hardware.tui_comm@1.0.so|cb02db4598465bcb72363784245df14ac9c2adea
-vendor/bin/hw/vendor.qti.hardware.tui_comm@1.0-service-qti|3328d433e889426d16fbae33a3304d783c70c0d5
+system/lib/vendor.qti.hardware.tui_comm@1.0.so|9731f132da85eb8dbecaaeb8de8aae688451de88|2687b74513d63934323c32e388ec978dfe1ed12c
+system/lib64/vendor.qti.hardware.tui_comm@1.0.so|cb02db4598465bcb72363784245df14ac9c2adea|10cf34293fee8cba8d26802419acdd129b555422
+vendor/bin/hw/vendor.qti.hardware.tui_comm@1.0-service-qti|3328d433e889426d16fbae33a3304d783c70c0d5|7b952462dded544875fbc644dce37ee01a81f8e3
 vendor/etc/init/vendor.qti.hardware.tui_comm@1.0-service-qti.rc|2cfc563d7e1579374f001c94588fae7835a12ffc
-vendor/lib/vendor.qti.hardware.tui_comm@1.0_vendor.so|cf86dc8570d565961c0009139f661fe7b9b01e34
-vendor/lib64/vendor.qti.hardware.tui_comm@1.0_vendor.so|706bc2080f47aa13537e565cd11fc18c1e7e7d64
+vendor/lib/vendor.qti.hardware.tui_comm@1.0_vendor.so|cf86dc8570d565961c0009139f661fe7b9b01e34|6789b3f7722aaf97fd1341b200a4da799eb00255
+vendor/lib64/vendor.qti.hardware.tui_comm@1.0_vendor.so|706bc2080f47aa13537e565cd11fc18c1e7e7d64|fc6192742af3d26fa08c2ab2ee68585094deb5a6
 
 ## Other Kang blobs
 # Listen - from gemini - OPR1.170623.032
