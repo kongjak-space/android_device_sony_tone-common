@@ -118,6 +118,9 @@ vendor.vidc.enc.disable.pq=true
 ro.nfc.port=I2C
 persist.nfc.smartcard.config=SIM1,SIM2,eSE1
 
+# Hardware Composer
+ro.hardware.hwcomposer=qcom
+
 # Perf
 ro.vendor.extension_library=libqti-perfd-client.so
 
