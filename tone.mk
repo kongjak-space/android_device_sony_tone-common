@@ -48,8 +48,11 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/qcom-caf/msm8996/display \
     hardware/qcom-caf/msm8996/media
 
-# RFS layout: select only the three Tone subsystems.
+# Firmware mountpoints and RFS layout: one canonical Soong producer per output.
 PRODUCT_PACKAGES += \
+    vendor_bt_firmware_mountpoint \
+    vendor_dsp_mountpoint \
+    vendor_firmware_mnt_mountpoint \
     rfs_msm_adsp_hlos_symlink \
     rfs_msm_adsp_ramdumps_symlink \
     rfs_msm_adsp_readonly_firmware_symlink \
