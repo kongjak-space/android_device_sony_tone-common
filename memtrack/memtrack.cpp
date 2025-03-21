@@ -24,6 +24,7 @@
 
 #include "memtrack.h"
 #include "memtrack_kgsl.h"
+#include <android-base/logging.h>
 
 namespace vendor {
 namespace qti {
@@ -51,8 +52,12 @@ ndk::ScopedAStatus Memtrack::getMemory(int pid, MemtrackType type,
 
     _aidl_return->clear();
 
-    if(type == MemtrackType::GL || type == MemtrackType::GRAPHICS) {
-        getKgslMemory(pid, type, _aidl_return);
+    if (type == MemtrackType::GL || type == MemtrackType::GRAPHICS) {
+        const int result = getKgslMemory(pid, type, _aidl_return);
+        if (result != 0) {
+            LOG(ERROR) << "Failed to get memory for pid " << pid;
+            return ndk::ScopedAStatus(AStatus_fromExceptionCode(EX_SERVICE_SPECIFIC));
+        }
     }
     return ndk::ScopedAStatus::ok();
 }
