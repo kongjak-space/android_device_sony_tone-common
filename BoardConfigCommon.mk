@@ -148,8 +148,8 @@ TARGET_COPY_OUT_ODM := vendor/odm
 TARGET_USES_MKE2FS := true
 
 # Power
-TARGET_TAP_TO_WAKE_NODE := "/sys/devices/virtual/input/clearpad/wakeup_gesture"
-TARGET_USES_INTERACTION_BOOST := true
+$(call soong_config_set_bool,qtipower,interaction_boost,true)
+$(call soong_config_set,qtipower,tap_to_wake_node,/sys/devices/virtual/input/clearpad/wakeup_gesture)
 
 # Device Properties
 TARGET_ODM_PROP := $(VENDOR_PATH)/odm.prop
