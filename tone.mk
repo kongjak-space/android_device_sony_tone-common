@@ -162,10 +162,6 @@ PRODUCT_PACKAGES += \
     init.msm.usb.configfs.rc \
     ueventd.qcom.rc
 
-# ConfigStore
-PRODUCT_PACKAGES += \
-    disable_configstore
-
 # Display
 PRODUCT_PACKAGES += \
     lineage.frameworks.displayservice@1.0.vendor \
