@@ -105,6 +105,7 @@ TARGET_USES_C2D_COMPOSITION := true
 TARGET_USES_GRALLOC1 := true
 TARGET_USES_HWC2 := true
 TARGET_USES_ION := true
+$(call soong_config_set_bool,libion,legacy_impl,true)
 TARGET_USES_OVERLAY := true
 USE_OPENGL_RENDERER := true
 $(call soong_config_set_bool,surfaceflinger,register_displayservice,true)
@@ -182,6 +183,7 @@ BOARD_ROOT_EXTRA_FOLDERS := odm metadata
 VENDOR_SECURITY_PATCH := 2019-05-01
 
 # SELinux
+include device/lineage/sepolicy/libion/sepolicy.mk
 include device/qcom/sepolicy-legacy-um/SEPolicy.mk
 
 BOARD_SEPOLICY_DIRS += $(VENDOR_PATH)/sepolicy/vendor
