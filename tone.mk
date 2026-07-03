@@ -204,6 +204,8 @@ PRODUCT_PACKAGES += \
     libtinyxml \
     libvulkan
 
+$(call soong_config_set_bool,libui,legacy_gralloc,true)
+
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/calib.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/calib.cfg
     
