@@ -175,8 +175,8 @@ TARGET_USERIMAGES_USE_F2FS := true
 ENABLE_VENDOR_RIL_SERVICE := true
 TARGET_USES_OLD_MNC_FORMAT := true
 
-# Root
-BOARD_ROOT_EXTRA_FOLDERS := odm
+# Root: metadata has no physical partition and is mounted as tmpfs.
+BOARD_ROOT_EXTRA_FOLDERS := odm metadata
 
 # Security patch level
 VENDOR_SECURITY_PATCH := 2019-05-01
