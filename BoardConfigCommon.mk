@@ -184,11 +184,6 @@ include device/qcom/sepolicy-legacy-um/SEPolicy.mk
 
 BOARD_SEPOLICY_DIRS += $(VENDOR_PATH)/sepolicy/vendor
 
-# Shim
-TARGET_LD_SHIM_LIBS := \
-  /system/lib64/lib-imsvt.so|libtone_shim.so \
-  /system/lib64/lib-imsvideocodec.so|libtone_shim.so
-
 # VNDK
 PRODUCT_FULL_TREBLE_OVERRIDE := true
 BOARD_VNDK_VERSION := current

@@ -89,6 +89,7 @@ function blob_fixup() {
         ;;
 
     system_ext/lib64/lib-imsvideocodec.so)
+        patchelf --remove-needed "libims-shim.so" "${2}"
         patchelf --add-needed "libims-shim.so" "${2}"
         ;;
     esac
