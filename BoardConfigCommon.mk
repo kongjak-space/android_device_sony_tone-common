@@ -199,6 +199,7 @@ WIFI_DRIVER_FW_PATH_STA     := "/vendor/etc/firmware/wlan/bcmdhd/fw_bcmdhd.bin"
 WIFI_HIDL_UNIFIED_SUPPLICANT_SERVICE_RC_ENTRY := true
 WPA_SUPPLICANT_VERSION      := VER_0_8_X
 WIFI_AVOID_IFACE_RESET_MAC_CHANGE := true
+$(call soong_config_set,wifi,hal_ctrl_request_timeout_sec,10)
 
 # Inherit from the proprietary version
 -include vendor/sony/tone-common/BoardConfigVendor.mk
