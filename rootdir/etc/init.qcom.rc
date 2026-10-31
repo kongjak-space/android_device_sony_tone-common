@@ -549,6 +549,7 @@ on property:persist.vendor.radio.multisim.config=dsds
     setprop persist.vendor.radio.block_allow_data 0
 
 on property:persist.vendor.radio.multisim.config=ss
+    setprop persist.radio.multisim.config ss
     setprop ro.telephony.default_network 22
     setprop persist.vendor.radio.block_allow_data 1
 

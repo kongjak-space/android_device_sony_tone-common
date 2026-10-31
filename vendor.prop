@@ -126,7 +126,6 @@ ro.soc.manufacturer=Qualcomm
 ro.soc.model=MSM8996
 
 # Radio
-persist.radio.multisim.config=dsds
 persist.vendor.data.iwlan.enable=true
 persist.vendor.radio.calls.on.ims=0
 persist.vendor.radio.csvt.enabled=false
