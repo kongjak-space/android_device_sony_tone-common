@@ -1,2 +1,8 @@
 soong_namespace {
 }
+
+filegroup {
+    name: "tone_bluetooth_config",
+    srcs: ["bluetooth/vnd_generic.txt"],
+    visibility: ["//hardware/broadcom/libbt:__pkg__"],
+}

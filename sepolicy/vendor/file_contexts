@@ -62,7 +62,7 @@
 /(vendor|system/vendor)/bin/hw/android\.hardware\.drm@1\.2-service.widevine                     u:object_r:hal_drm_widevine_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.power-service-qti-legacy                       u:object_r:hal_power_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.vibrator-service\.legacy                       u:object_r:hal_vibrator_default_exec:s0
-/(vendor|system/vendor)/bin/hw/android\.hardware\.drm@1\.3-service\.clearkey                    u:object_r:hal_drm_clearkey_exec:s0
+/(vendor|system/vendor)/bin/hw/android\.hardware\.memtrack-service\.sony-tone                      u:object_r:hal_memtrack_default_exec:s0
 
 # vendor services
 /(vendor|system/vendor)/bin/taimport_vendor                     u:object_r:taimport_vendor_exec:s0

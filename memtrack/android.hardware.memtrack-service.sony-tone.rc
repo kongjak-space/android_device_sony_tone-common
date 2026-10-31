@@ -1,0 +1,5 @@
+service vendor.memtrack-sony-tone /vendor/bin/hw/android.hardware.memtrack-service.sony-tone
+    class hal
+    user system
+    group system
+    interface aidl android.hardware.memtrack.IMemtrack/default

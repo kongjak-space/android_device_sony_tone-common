@@ -44,6 +44,7 @@ TARGET_SCREEN_WIDTH := 1080
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     device/sony/tone-common \
+    hardware/broadcom/libbt \
     hardware/qcom-caf/msm8996/display \
     hardware/qcom-caf/msm8996/media
 
@@ -169,8 +170,7 @@ PRODUCT_PACKAGES += \
     android.hardware.graphics.allocator@2.0-service \
     android.hardware.graphics.composer@2.1-service \
     android.hardware.graphics.mapper@2.0-impl \
-    android.hardware.memtrack@1.0-impl \
-    android.hardware.memtrack@1.0-service \
+    android.hardware.memtrack-service.sony-tone \
     gralloc.msm8996 \
     hwcomposer.msm8996 \
     memtrack.msm8996 \
@@ -420,10 +420,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     thermanager
 
-# Trust HAL
-PRODUCT_PACKAGES += \
-    vendor.lineage.trust@1.0-service
-
 # USB
 PRODUCT_PACKAGES += \
     android.hardware.usb@1.0 \
@@ -435,7 +431,9 @@ PRODUCT_EXTRA_VNDK_VERSIONS := 28 29 30
 $(foreach target, $(shell cat $(LOCAL_PATH)/vndk.txt), $(eval PRODUCT_PACKAGES += $(target).vendor))
 
 PRODUCT_PACKAGES += \
-    vndk_package
+    com.android.vndk.v28 \
+    com.android.vndk.v29 \
+    com.android.vndk.v30
 
 PRODUCT_COPY_FILES += \
     prebuilts/vndk/v29/arm64/arch-arm64-armv8-a/shared/vndk-core/libprotobuf-cpp-lite.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libprotobuf-cpp-lite-v29.so

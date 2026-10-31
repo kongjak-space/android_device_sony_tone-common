@@ -1,0 +1,4 @@
+# KGSL per-process accounting uses sysfs_kgsl_proc, granted by QCOM policy.
+binder_use(hal_memtrack_default)
+# Inspect the actual GPU device number; no GPU open/read/write access.
+allow hal_memtrack_default gpu_device:chr_file getattr;
