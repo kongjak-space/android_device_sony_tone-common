@@ -7,7 +7,6 @@ android.frameworks.cameraservice.common@2.0
 android.frameworks.cameraservice.device@2.0
 android.frameworks.cameraservice.service@2.0
 android.frameworks.cameraservice.service@2.1
-android.frameworks.displayservice@1.0
 android.frameworks.schedulerservice@1.0
 android.frameworks.stats@1.0
 android.hardware.atrace@1.0

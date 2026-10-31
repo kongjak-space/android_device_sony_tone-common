@@ -148,7 +148,7 @@ ifneq (,$(filter $(strip $(SOMC_KERNEL_VERSION)),4.9 4.14))
 LOCAL_SHARED_LIBRARIES += libion
 endif
 ifeq ($(USE_DISPLAY_SERVICE),true)
-LOCAL_SHARED_LIBRARIES += android.frameworks.displayservice@1.0 libhidlbase
+LOCAL_SHARED_LIBRARIES += lineage.frameworks.displayservice@1.0 libhidlbase
 else
 LOCAL_SHARED_LIBRARIES += libgui
 endif
@@ -158,6 +158,7 @@ endif
 
 LOCAL_HEADER_LIBRARIES += camera_common_headers
 LOCAL_HEADER_LIBRARIES += display_headers
+LOCAL_HEADER_LIBRARIES += qti_kernel_headers
 
 ifeq ($(TARGET_USES_CASH_EXTENSION), true)
 LOCAL_SHARED_LIBRARIES += libcashctl
