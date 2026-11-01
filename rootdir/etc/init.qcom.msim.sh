@@ -8,7 +8,7 @@ MSIM_DEVICES=(
 MSIM_DEVICE=0
 
 for device in "${MSIM_DEVICES[@]}"; do
-    if grep -q "Model: ${device}" /dev/block/bootdevice/by-name/LTALabel; then
+    if grep -q "Model: ${device}" /dev/block/by-name/LTALabel; then
         MSIM_DEVICE=1
         break
     fi

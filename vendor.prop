@@ -87,7 +87,7 @@ ro.vendor.display.cabl=0
 drm.service.enabled=true
 
 # FRP
-ro.frp.pst=/dev/block/bootdevice/by-name/frp
+ro.frp.pst=/dev/block/by-name/frp
 
 # Graphics
 debug.egl.hw=1

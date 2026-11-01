@@ -622,7 +622,7 @@ service vendor.hvdcp_opti /vendor/bin/hvdcp_opti
     group system wakelock
 
 # TA daemon
-service vendor.tad_static /vendor/bin/tad_static /dev/block/bootdevice/by-name/TA 0,16
+service vendor.tad_static /vendor/bin/tad_static /dev/block/by-name/TA 0,16
     class core
     user oem_2997
     group oem_2997 root
