@@ -1,11 +1,17 @@
 # Block devices
-/dev/block/platform/soc/7464900\.sdhci/by-name/LTALabel        u:object_r:ltalabel_block_device:s0
+/dev/block/(platform/soc/7464900\.sdhci/)?by-name/LTALabel     u:object_r:ltalabel_block_device:s0
 
-/dev/block/platform/soc/7464900\.sdhci/by-name/modemst1        u:object_r:modem_block_device:s0
-/dev/block/bootdevice/by-name/modemst1                         u:object_r:modem_block_device:s0
+/dev/block/(platform/soc/7464900\.sdhci/)?by-name/modemst1    u:object_r:modem_block_device:s0
+/dev/block/(platform/soc/7464900\.sdhci/)?by-name/modemst2    u:object_r:modem_block_device:s0
+/dev/block/(platform/soc/7464900\.sdhci/)?by-name/FOTAKernel  u:object_r:recovery_block_device:s0
 
-/dev/block/platform/soc/7464900\.sdhci/by-name/modemst2        u:object_r:modem_block_device:s0
-/dev/block/bootdevice/by-name/modemst2                         u:object_r:modem_block_device:s0
+# Canonical boot-device links; standard platform labels remain inherited.
+/dev/block/by-name/boot                                    u:object_r:boot_block_device:s0
+/dev/block/by-name/system                                  u:object_r:system_block_device:s0
+/dev/block/by-name/userdata                                u:object_r:userdata_block_device:s0
+/dev/block/by-name/cache                                   u:object_r:cache_block_device:s0
+/dev/block/by-name/frp                                     u:object_r:frp_block_device:s0
+/dev/block/by-name/persist                                 u:object_r:persist_block_device:s0
 
 # Root files
 /bt_firmware(/.*)?    u:object_r:bt_firmware_file:s0
@@ -13,16 +19,19 @@
 /persist(/.*)?        u:object_r:mnt_vendor_file:s0
 
 # Devices
-/dev/block/platform/soc/7464900\.sdhci/by-name/appslog    u:object_r:appslog_block_device:s0
-/dev/block/platform/soc/7464900\.sdhci/by-name/diag       u:object_r:diag_block_device:s0
+/dev/block/(platform/soc/7464900\.sdhci/)?by-name/apps_log   u:object_r:appslog_block_device:s0
+/dev/block/(platform/soc/7464900\.sdhci/)?by-name/diag       u:object_r:diag_block_device:s0
 /dev/esfp0                                                u:object_r:etsd_device:s0
-/dev/block/platform/soc/7464900\.sdhci/by-name/TA         u:object_r:tad_block_device:s0
+/dev/block/(platform/soc/7464900\.sdhci/)?by-name/TA         u:object_r:tad_block_device:s0
 /dev/socket/qnsbsd                                        u:object_r:qns_socket:s0
 /dev/socket/tad                                           u:object_r:tad_socket:s0
 /dev/fingerprint                                          u:object_r:sysfs_fingerprint:s0
 /dev/pn54x                                                u:object_r:nfc_device:s0
 
 # Sys files
+# Keep restorecon consistent with the exact genfs label, overriding the
+# inherited generic MDSS backlight expression.
+/sys/devices/soc/900000\.qcom,mdss_mdp/900000\.qcom,mdss_mdp:qcom,mdss_fb_primary/leds/lcd-backlight(/.*)? u:object_r:sysfs_leds:s0
 /sys/class/qns(/.*)?                                                                    u:object_r:qns_sysfs:s0
 /sys/devices/soc/soc:fpc1020(/.*)?                                                      u:object_r:sysfs_fpc:s0
 /sys/devices(/platform)?/soc/[a-z0-9]+\.qcom,jpeg/video4linux/video[0-9]+/name(/.*)?    u:object_r:sysfs_graphics:s0

@@ -1,0 +1,6 @@
+# The physical supplies use the existing Qualcomm battery/USB types.
+# Recovery's health monitor only reads them; charger/health HAL grants are inherited.
+recovery_only(`
+    r_dir_file(recovery, sysfs_battery_supply)
+    r_dir_file(recovery, sysfs_usb_supply)
+')

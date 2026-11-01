@@ -7,9 +7,20 @@ genfscon sysfs /devices/virtual/input/clearpad/wakeup_gesture u:object_r:sysfs_t
 # Read-only thermal HAL discovery; thermanager retains mitigation writes.
 genfscon sysfs /class/thermal u:object_r:sysfs_thermal:s0
 
+# Physical power-supply targets observed on Dora; class entries are symlinks.
+genfscon sysfs /devices/soc/400f000.qcom,spmi/spmi-0/spmi0-02/400f000.qcom,spmi:qcom,pmi8994@2:qcom,qpnp-smbcharger/power_supply/battery u:object_r:sysfs_battery_supply:s0
+genfscon sysfs /devices/soc/400f000.qcom,spmi/spmi-0/spmi0-02/400f000.qcom,spmi:qcom,pmi8994@2:qcom,qpnp-smbcharger/power_supply/dc u:object_r:sysfs_battery_supply:s0
+genfscon sysfs /devices/soc/400f000.qcom,spmi/spmi-0/spmi0-02/400f000.qcom,spmi:qcom,pmi8994@2:qcom,qpnp-smbcharger/power_supply/usb u:object_r:sysfs_usb_supply:s0
+genfscon sysfs /devices/soc/400f000.qcom,spmi/spmi-0/spmi0-02/400f000.qcom,spmi:qcom,pmi8994@2:qcom,fg/power_supply/bms u:object_r:sysfs_battery_supply:s0
+genfscon sysfs /devices/soc/400f000.qcom,spmi/spmi-0/spmi0-02/400f000.qcom,spmi:qcom,pmi8994@2:bcl@4200/power_supply/fg_adc u:object_r:sysfs_battery_supply:s0
+genfscon sysfs /devices/soc/7411000.qusb/power_supply/dpdm u:object_r:sysfs_usb_supply:s0
+
+# Recovery and the light HAL use the standard LED access, not all MDSS nodes.
+genfscon sysfs /devices/soc/900000.qcom,mdss_mdp/900000.qcom,mdss_mdp:qcom,mdss_fb_primary/leds/lcd-backlight u:object_r:sysfs_leds:s0
+
 genfscon debugfs /rmt_storage            u:object_r:debugfs_rmt:s0
 genfscon debugfs /wlan0                  u:object_r:debugfs_wlan:s0
 
-genfscon sysfs /sys/devices/soc/400f000.qcom,spmi/spmi-0/spmi0-03/400f000.qcom,spmi:qcom,pmi8994@3:qcom,leds@d000/leds u:object_r:sysfs_leds:s0
+genfscon sysfs /devices/soc/400f000.qcom,spmi/spmi-0/spmi0-03/400f000.qcom,spmi:qcom,pmi8994@3:qcom,leds@d000/leds u:object_r:sysfs_leds:s0
 
 genfscon sysfs /sys/devices/soc/9300000.qcom,lpass       u:object_r:sysfs_msm_subsys:s0
