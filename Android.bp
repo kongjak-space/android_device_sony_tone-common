@@ -6,3 +6,10 @@ filegroup {
     srcs: ["bluetooth/vnd_generic.txt"],
     visibility: ["//hardware/broadcom/libbt:__pkg__"],
 }
+
+vintf_compatibility_matrix {
+    name: "framework_compatibility_matrix.sony_tone_kernel.xml",
+    stem: "compatibility_matrix.3.xml",
+    srcs: ["framework_compatibility_matrix_kernel.xml"],
+    kernel_configs: ["kernel_config_p_4.4"],
+}

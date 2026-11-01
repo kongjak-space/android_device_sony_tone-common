@@ -226,6 +226,9 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     fs_config_files
 
+# Preserve the actual P-era kernel contract alongside current HAL matrices.
+PRODUCT_PACKAGES += framework_compatibility_matrix.sony_tone_kernel.xml
+
 # Gatekeeper
 PRODUCT_PACKAGES += \
     android.hardware.gatekeeper@1.0.vendor \
