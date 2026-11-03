@@ -91,7 +91,6 @@ ndk::ScopedAStatus Power::setMode(Mode type, bool enabled) {
         case Mode::CAMERA_STREAMING_LOW:
         case Mode::CAMERA_STREAMING_MID:
         case Mode::CAMERA_STREAMING_HIGH:
-        case Mode::VR:
             LOG(INFO) << "Mode " << static_cast<int32_t>(type) << "Not Supported";
             break;
         case Mode::LAUNCH:
@@ -100,9 +99,11 @@ ndk::ScopedAStatus Power::setMode(Mode type, bool enabled) {
         case Mode::INTERACTIVE:
             setInteractive(enabled);
             break;
+        case Mode::VR:
+            powerHint(POWER_HINT_VR_MODE, enabled);
+            break;
         case Mode::SUSTAINED_PERFORMANCE:
-        case Mode::FIXED_PERFORMANCE:
-            power_hint(POWER_HINT_SUSTAINED_PERFORMANCE, NULL);
+            powerHint(POWER_HINT_SUSTAINED_PERFORMANCE, enabled);
             break;
         default:
             LOG(INFO) << "Mode " << static_cast<int32_t>(type) << "Not Supported";
@@ -127,7 +128,7 @@ ndk::ScopedAStatus Power::isModeSupported(Mode type, bool* _aidl_return) {
         case Mode::LAUNCH:
         case Mode::INTERACTIVE:
         case Mode::SUSTAINED_PERFORMANCE:
-        case Mode::FIXED_PERFORMANCE:
+        case Mode::VR:
             *_aidl_return = true;
             break;
         default:
