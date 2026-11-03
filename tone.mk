@@ -45,8 +45,16 @@ TARGET_SCREEN_WIDTH := 1080
 PRODUCT_SOONG_NAMESPACES += \
     device/sony/tone-common \
     hardware/broadcom/libbt \
-    hardware/qcom-caf/msm8996/display \
-    hardware/qcom-caf/msm8996/media
+    vendor/sony/hardware/display \
+    hardware/qcom/media
+
+# Legacy providers live in device/vendor projects, not patched shared trees.
+PRODUCT_SOURCE_ROOT_DIRS += \
+    -hardware/qcom-caf/msm8996/audio \
+    -hardware/qcom-caf/msm8996/display \
+    -hardware/qcom-caf/msm8996/media \
+    -hardware/sony/thermanager \
+    -prebuilts/vndk/v28
 
 # Firmware mountpoints and RFS layout: one canonical Soong producer per output.
 PRODUCT_PACKAGES += \
