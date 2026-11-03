@@ -30,6 +30,9 @@ ifneq ($(filter dora kagura keyaki,$(TARGET_DEVICE)),)
 
 include $(call all-makefiles-under,$(LOCAL_PATH))
 
+include $(call project-path-for,qcom-audio)/Android.mk
+include $(call project-path-for,qcom-media)/Android.mk
+
 include $(CLEAR_VARS)
 
 VENUS_IMAGES := venus.b00 venus.b01 venus.b02 venus.b03 venus.b04 venus.mdt
