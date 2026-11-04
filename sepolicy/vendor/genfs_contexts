@@ -6,7 +6,6 @@ genfscon sysfs /devices/virtual/input/clearpad/wakeup_gesture u:object_r:sysfs_t
 
 # Read-only thermal HAL discovery; thermanager retains mitigation writes.
 genfscon sysfs /class/thermal u:object_r:sysfs_thermal:s0
-genfscon sysfs /devices/virtual/thermal u:object_r:sysfs_thermal:s0
 
 genfscon debugfs /rmt_storage            u:object_r:debugfs_rmt:s0
 genfscon debugfs /wlan0                  u:object_r:debugfs_wlan:s0
