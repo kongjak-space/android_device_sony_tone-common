@@ -1,8 +1,8 @@
 cc_binary {
-    name: "vendor.qti.hardware.memtrack-service",
+    name: "android.hardware.memtrack-service.sony-tone",
     relative_install_path: "hw",
-    init_rc: ["memtrack_qti.rc"],
-    vintf_fragments: ["memtrack_qti.xml"],
+    init_rc: ["android.hardware.memtrack-service.sony-tone.rc"],
+    vintf_fragments: ["android.hardware.memtrack-service.sony-tone.xml"],
     vendor: true,
     cflags: [
         "-Werror",

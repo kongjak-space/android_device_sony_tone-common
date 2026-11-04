@@ -64,7 +64,7 @@ ndk::ScopedAStatus Memtrack::getMemory(int pid, MemtrackType type,
 
 ndk::ScopedAStatus Memtrack::getGpuDeviceInfo(std::vector<DeviceInfo>* _aidl_return) {
     _aidl_return->clear();
-    DeviceInfo dev_info = {.id = 0, .name = "kgsl"};
+    DeviceInfo dev_info = {.id = 0, .name = "kgsl-3d0"};
     _aidl_return->emplace_back(dev_info);
     return ndk::ScopedAStatus::ok();
 }

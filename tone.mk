@@ -208,7 +208,6 @@ PRODUCT_PACKAGES += \
     android.hardware.memtrack-service.sony-tone \
     gralloc.msm8996 \
     hwcomposer.qcom \
-    memtrack.msm8996 \
     libdisplayconfig \
     libqdMetaData.system \
     libtinyxml \
