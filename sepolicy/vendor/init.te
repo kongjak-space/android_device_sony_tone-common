@@ -1,5 +1,9 @@
 # Allow init to read files in /lta-label
 r_dir_file(init, lta_label)
+
+# Label the LTALabel node and aliases created before SELinux initialization.
+allow init ltalabel_block_device:{ blk_file lnk_file } relabelto;
+
 # Allow init to mount /dsp with adsprpcd_file context
 allow init adsprpcd_file:filesystem { mount relabelfrom relabelto };
 

@@ -47,6 +47,8 @@ on early-init
     wait /dev/block/by-name/LTALabel
     exec_start msim_sh
     setprop ro.boot.product.hardware.sku ${vendor.radio.hardware.sku}
+    setprop ro.semc.product.model ${vendor.radio.ltalabel.model}
+    setprop ro.semc.ms_type_id ${vendor.radio.ltalabel.type}
 
 on init
     wait /dev/block/platform/soc/${ro.boot.bootdevice}
@@ -82,6 +84,7 @@ on fs
     mkdir /mnt/vendor/persist/hvdcp_opti 0770 root system
     mkdir /mnt/vendor/persist/time 0770 system system
     mkdir /mnt/vendor/persist/battery 0700 system system
+    mkdir /mnt/vendor/persist/wlan 0770 root wifi
     restorecon_recursive /mnt/vendor/persist
 
     # Sony trim area damon
@@ -274,6 +277,7 @@ on boot
     # Tap to wake
     chown system system /sys/devices/virtual/input/clearpad/wakeup_gesture
     chmod 0660 /sys/devices/virtual/input/clearpad/wakeup_gesture
+    restorecon /sys/devices/virtual/input/clearpad/wakeup_gesture
 
     # Access permission for Bluetooth
     chown bluetooth bluetooth /sys/module/bluetooth_power/parameters/power
