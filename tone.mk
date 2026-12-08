@@ -428,6 +428,7 @@ PRODUCT_PACKAGES += \
     android.frameworks.sensorservice@1.0.vendor \
     android.hardware.sensors@1.0-impl \
     android.hardware.sensors@1.0-service \
+    libpower.vendor \
     libsensorndkbridge
 
 PRODUCT_COPY_FILES += \
@@ -478,6 +479,16 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     libprotobuf-cpp-lite-v29
+
+# Legacy vendor ELF dependencies are not pulled in by PRODUCT_COPY_FILES.
+# Keep these in the device product so regenerating vendor makefiles retains them.
+PRODUCT_PACKAGES += \
+    libhidlbase-v32 \
+    libhidlbase-v32.vendor \
+    libion.vendor \
+    libnetutils.vendor \
+    libsqlite.vendor \
+    libutils-v33
 
 # Vibrator
 PRODUCT_PACKAGES += \
