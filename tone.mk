@@ -365,7 +365,7 @@ PRODUCT_PACKAGES += \
 
 # Power
 PRODUCT_PACKAGES += \
-    android.hardware.power-service-qti-legacy \
+    android.hardware.power-service-qti \
     vendor.qti.hardware.perf@1.0 \
     vendor.qti.hardware.perf@2.0 \
     vendor.qti.hardware.perf@1.0.vendor \

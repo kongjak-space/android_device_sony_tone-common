@@ -159,7 +159,6 @@ TARGET_COPY_OUT_ODM := vendor/odm
 TARGET_USES_MKE2FS := true
 
 # Power
-$(call soong_config_set_bool,qtipower,legacy_perflock,true)
 $(call soong_config_set_bool,qtipower,interaction_boost,true)
 $(call soong_config_set,qtipower,tap_to_wake_node,/sys/devices/virtual/input/clearpad/wakeup_gesture)
 
