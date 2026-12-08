@@ -32,8 +32,18 @@ on init
     write /sys/devices/soc/${ro.boot.bootdevice}/${ro.boot.bootdevice}:ufs_variant/pm_qos_enable 0
     write /sys/module/lpm_levels/parameters/sleep_disabled "Y"
 
-    # Drop write bit from cpu_max_freq so that libqti-perfd can't set it
-    chmod 0444 /sys/module/msm_performance/parameters/cpu_max_freq
+    # Independent cooling votes are owned by thermanager, not perfd.
+    chmod 0644 /sys/devices/virtual/thermal/cooling_device0/cur_state
+    chmod 0644 /sys/devices/virtual/thermal/cooling_device1/cur_state
+    chmod 0644 /sys/devices/virtual/thermal/cooling_device2/cur_state
+    chmod 0644 /sys/devices/virtual/thermal/cooling_device3/cur_state
+    restorecon /sys/devices/virtual/thermal/cooling_device0/cur_state
+    restorecon /sys/devices/virtual/thermal/cooling_device1/cur_state
+    restorecon /sys/devices/virtual/thermal/cooling_device2/cur_state
+    restorecon /sys/devices/virtual/thermal/cooling_device3/cur_state
+
+    # hvdcp_opti drops to system before notifying the charger of QC3 support.
+    chown system system /sys/class/power_supply/battery/dp_dm
 
 on boot
     # Update foreground and background cpusets
@@ -196,8 +206,3 @@ service energy-awareness /vendor/bin/energy-awareness
     user root
     group system
     oneshot
-
-service vendor.hvdcp_opti /vendor/bin/hvdcp_opti
-    class main
-    user root
-    group system wakelock

@@ -30,9 +30,14 @@
 /dev/pn54x                                                u:object_r:nfc_device:s0
 
 # Sys files
+/sys/devices/virtual/input/input[0-9]+/wakeup_gesture       u:object_r:sysfs_tap_to_wake:s0
+/sys/devices/virtual/thermal/cooling_device[0-3]/cur_state u:object_r:sysfs_thermal_cpu_limit:s0
+/sys/class/thermal/cooling_device[0-3]/cur_state u:object_r:sysfs_thermal_cpu_limit:s0
 # Keep restorecon consistent with the exact genfs label, overriding the
 # inherited generic MDSS backlight expression.
 /sys/devices/soc/900000\.qcom,mdss_mdp/900000\.qcom,mdss_mdp:qcom,mdss_fb_primary/leds/lcd-backlight(/.*)? u:object_r:sysfs_leds:s0
+# Preserve the existing QCOM accounting label across recursive restorecon.
+/sys/devices/virtual/kgsl/kgsl/proc(/.*)?                                                u:object_r:sysfs_kgsl_proc:s0
 /sys/class/qns(/.*)?                                                                    u:object_r:qns_sysfs:s0
 /sys/devices/soc/soc:fpc1020(/.*)?                                                      u:object_r:sysfs_fpc:s0
 /sys/devices(/platform)?/soc/[a-z0-9]+\.qcom,jpeg/video4linux/video[0-9]+/name(/.*)?    u:object_r:sysfs_graphics:s0

@@ -1,8 +1,10 @@
+genfscon sysfs /devices/virtual/thermal/cooling_device0/cur_state u:object_r:sysfs_thermal_cpu_limit:s0
+genfscon sysfs /devices/virtual/thermal/cooling_device1/cur_state u:object_r:sysfs_thermal_cpu_limit:s0
+genfscon sysfs /devices/virtual/thermal/cooling_device2/cur_state u:object_r:sysfs_thermal_cpu_limit:s0
+genfscon sysfs /devices/virtual/thermal/cooling_device3/cur_state u:object_r:sysfs_thermal_cpu_limit:s0
 genfscon sysfs /kernel/boot_adsp/boot    u:object_r:sysfs_msm_subsys:s0
 genfscon sysfs /kernel/boot_cdsp/boot    u:object_r:sysfs_msm_subsys:s0
 genfscon sysfs /kernel/boot_slpi/boot    u:object_r:sysfs_msm_subsys:s0
-
-genfscon sysfs /devices/virtual/input/clearpad/wakeup_gesture u:object_r:sysfs_tap_to_wake:s0
 
 # Read-only thermal HAL discovery; thermanager retains mitigation writes.
 genfscon sysfs /class/thermal u:object_r:sysfs_thermal:s0

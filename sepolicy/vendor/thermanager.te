@@ -7,6 +7,7 @@ allow thermanager {
     sysfs_battery_supply
     sysfs_devices_system_cpu
     sysfs_kgsl
+    sysfs_msm_perf
     sysfs_thermal
     sysfs_usb_supply
 }:dir search;
@@ -15,6 +16,7 @@ allow thermanager {
     sysfs_battery_supply
     sysfs_devices_system_cpu
     sysfs_kgsl
+    sysfs_thermal_cpu_limit
     sysfs_thermal
     sysfs_usb_supply
 }:{ file lnk_file } rw_file_perms;
