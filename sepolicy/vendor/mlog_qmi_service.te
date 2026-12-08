@@ -9,3 +9,6 @@ allow mlog_qmi_service self:capability net_raw;
 # Allow mlog_qmi_service to create self:socket
 allow mlog_qmi_service self:socket create_socket_perms;
 allowxperm mlog_qmi_service self:socket ioctl msm_sock_ipc_ioctls;
+
+# Let QMI's QRTR capability probe reach the kernel's EAFNOSUPPORT result.
+allow mlog_qmi_service self:qipcrtr_socket create;
