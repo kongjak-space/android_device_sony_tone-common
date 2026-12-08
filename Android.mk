@@ -33,6 +33,16 @@ include $(call all-makefiles-under,$(LOCAL_PATH))
 include $(call project-path-for,qcom-audio)/Android.mk
 include $(call project-path-for,qcom-media)/Android.mk
 
+# The legacy HALs and camera expect the current kernel's exported UAPI here.
+tone_uapi_exports := EXPORTS.$(call intermediates-dir-for,HEADER_LIBRARIES,generated_kernel_headers)
+tone_uapi_dir := $(patsubst -I%/include,%,$(filter -I%/usr/include,$($(tone_uapi_exports).FLAGS)))
+tone_legacy_uapi := $(TARGET_OUT_INTERMEDIATES)/KERNEL_OBJ/usr
+$(tone_legacy_uapi): PRIVATE_UAPI_DIR := $(abspath $(tone_uapi_dir))
+$(tone_legacy_uapi): $($(tone_uapi_exports).DEPS)
+	$(hide) test -s $(PRIVATE_UAPI_DIR)/include/linux/msm_audio.h
+	$(hide) mkdir -p $(dir $@)
+	$(hide) ln -sfnT $(PRIVATE_UAPI_DIR) $@
+
 include $(CLEAR_VARS)
 
 VENUS_IMAGES := venus.b00 venus.b01 venus.b02 venus.b03 venus.b04 venus.mdt
