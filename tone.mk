@@ -436,7 +436,7 @@ PRODUCT_COPY_FILES += \
 
 # Shim
 PRODUCT_PACKAGES += \
-    libshim_binder \
+    libshim_binder_sony_tone \
     libcutils_shim \
     libims-shim
 
@@ -451,7 +451,7 @@ PRODUCT_PACKAGES += \
 
 # Tethering
 PRODUCT_PACKAGES += \
-    TetheringConfigOverlay
+    TetheringConfigOverlaySonyTone
 
 # Thermal
 PRODUCT_PACKAGES += \
@@ -502,7 +502,7 @@ PRODUCT_PACKAGES += \
     libcld80211 \
     libwifi-hal-bcm \
     libwpa_client \
-    WifiOverlay \
+    WifiOverlaySonyTone \
     wpa_supplicant \
     wpa_supplicant.conf
 

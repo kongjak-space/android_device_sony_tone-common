@@ -1,5 +1,7 @@
 cc_library_shared {
-    name: "libshim_binder",
+    name: "libshim_binder_sony_tone",
+    stem: "libshim_binder",
+    compile_multilib: "64",
     proprietary: true,
     defaults: ["hidl_defaults"],
     srcs: [
