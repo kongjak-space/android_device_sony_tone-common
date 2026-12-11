@@ -55,7 +55,6 @@ PRODUCT_SOURCE_ROOT_DIRS += \
     -hardware/qcom-caf/msm8996/audio \
     -hardware/qcom-caf/msm8996/display \
     -hardware/qcom-caf/msm8996/media \
-    -hardware/sony/thermanager \
     -prebuilts/vndk/v28
 
 # Firmware mountpoints and RFS layout: one canonical Soong producer per output.
