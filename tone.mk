@@ -48,10 +48,9 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/google/interfaces \
     hardware/google/pixel/pixelstats \
     hardware/google/pixel/thermal \
-    vendor/sony/hardware/display \
     hardware/qcom/media
 
-# Legacy providers live in device/vendor projects, not patched shared trees.
+# Exclude shared providers replaced by Tone's legacy stack.
 PRODUCT_SOURCE_ROOT_DIRS += \
     -hardware/qcom-caf/msm8996/audio \
     -hardware/qcom-caf/msm8996/display \

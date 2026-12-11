@@ -19,11 +19,13 @@ BOARD_VENDOR := sony
 
 VENDOR_PATH := device/sony/tone-common
 
-QCOM_SOONG_NAMESPACE := vendor/sony/hardware
+QCOM_SOONG_NAMESPACE := hardware/qcom/display
 USE_DEVICE_SPECIFIC_AUDIO := true
 DEVICE_SPECIFIC_AUDIO_PATH := hardware/qcom/audio
 USE_DEVICE_SPECIFIC_DISPLAY := true
-DEVICE_SPECIFIC_DISPLAY_PATH := $(QCOM_SOONG_NAMESPACE)/display
+DEVICE_SPECIFIC_DISPLAY_PATH := $(QCOM_SOONG_NAMESPACE)
+# The CAF branch exports display headers directly from its root namespace.
+override SOONG_CONFIG_qtidisplay_headers_namespace := $(DEVICE_SPECIFIC_DISPLAY_PATH)
 USE_DEVICE_SPECIFIC_MEDIA := true
 DEVICE_SPECIFIC_MEDIA_PATH := hardware/qcom/media
 
